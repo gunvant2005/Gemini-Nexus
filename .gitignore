@@ -1,0 +1,38 @@
+# Environments / API Keys / Secrets
+.env
+.env.local
+.env.*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache & virtualenvs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Logs
+*.log
+
+# Node / JS dependencies
+node_modules/
+npm-debug.log*
+
+# Editor/OS files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db

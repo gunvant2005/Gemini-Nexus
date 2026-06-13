@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Search Grounding</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/static/js/app.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i data-lucide="sparkles" class="logo-icon"></i>
+                    <span>Gemini Nexus</span>
+                </div>
+                <button class="new-chat-btn" id="new-chat-btn">
+                    <i data-lucide="plus"></i>
+                    <span>New Chat</span>
+                </button>
+            </div>
+            
+            <div class="chats-list" id="chats-list"></div>
+            
+            <div class="sidebar-footer">
+                <div class="toggle-container">
+                    <div class="toggle-info">
+                        <i data-lucide="search" class="footer-icon"></i>
+                        <span>Search Grounding</span>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="search-grounding-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+                <div class="api-status">
+                    <div class="status-dot online"></div>
+                    <span>Gemini API Connected</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="chat-title-container">
+                    <h2 id="active-chat-title">Select or Create a Chat</h2>
+                </div>
+            </header>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="welcome-screen" id="welcome-screen">
+                    <i data-lucide="bot" class="welcome-bot-icon"></i>
+                    <h1>How can I help you today?</h1>
+                    <p>Ask real-time questions. Grounding search will retrieve up-to-date details.</p>
+                    <div class="suggestions-grid">
+                        <div class="suggestion-card" data-prompt="What is the current price of Bitcoin?">
+                            <i data-lucide="bitcoin" class="suggestion-icon bitcoin-color"></i>
+                            <div class="suggestion-text">
+                                <strong>Price of Bitcoin</strong>
+                                <span>Get live cryptocurrency valuations</span>
+                            </div>
+                        </div>
+                        <div class="suggestion-card" data-prompt="What is the current weather in Mumbai?">
+                            <i data-lucide="cloud-sun" class="suggestion-icon weather-color"></i>
+                            <div class="suggestion-text">
+                                <strong>Weather in Mumbai</strong>
+                                <span>Get real-time temperature and conditions</span>
+                            </div>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Latest news in artificial intelligence today">
+                            <i data-lucide="newspaper" class="suggestion-icon news-color"></i>
+                            <div class="suggestion-text">
+                                <strong>AI News</strong>
+                                <span>Discover breaking tech developments</span>
+                            </div>
+                        </div>
+                        <div class="suggestion-card" data-prompt="Explain quantum computing in simple terms">
+                            <i data-lucide="brain-circuit" class="suggestion-icon science-color"></i>
+                            <div class="suggestion-text">
+                                <strong>Quantum Physics</strong>
+                                <span>Learn complex terms easily</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <form id="chat-form" class="chat-form">
+                    <div class="input-wrapper">
+                        <textarea id="user-input" placeholder="Message Gemini..." rows="1" required></textarea>
+                        <button type="submit" class="send-btn" id="send-btn">
+                            <i data-lucide="arrow-up"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
